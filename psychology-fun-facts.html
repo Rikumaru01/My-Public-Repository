@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Psychology Fun Facts</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            color: white;
+            margin-bottom: 40px;
+            animation: slideIn 0.8s ease-out;
+        }
+
+        header h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        header p {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+
+        .facts-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+
+        .fact-card {
+            background: white;
+            border-radius: 15px;
+            padding: 25px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            transition: all 0.3s ease;
+            animation: fadeIn 0.6s ease-out forwards;
+            opacity: 0;
+        }
+
+        .fact-card:nth-child(1) { animation-delay: 0.1s; }
+        .fact-card:nth-child(2) { animation-delay: 0.2s; }
+        .fact-card:nth-child(3) { animation-delay: 0.3s; }
+        .fact-card:nth-child(4) { animation-delay: 0.4s; }
+        .fact-card:nth-child(5) { animation-delay: 0.5s; }
+        .fact-card:nth-child(6) { animation-delay: 0.6s; }
+
+        .fact-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+        }
+
+        .fact-number {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 40px;
+            font-weight: bold;
+            margin-bottom: 15px;
+            font-size: 1.2em;
+        }
+
+        .fact-card h3 {
+            color: #333;
+            margin-bottom: 10px;
+            font-size: 1.3em;
+        }
+
+        .fact-card p {
+            color: #666;
+            line-height: 1.6;
+            font-size: 1em;
+        }
+
+        .fact-card .emoji {
+            font-size: 2em;
+            margin-right: 10px;
+        }
+
+        footer {
+            text-align: center;
+            color: white;
+            padding-top: 20px;
+            border-top: 2px solid rgba(255, 255, 255, 0.2);
+            opacity: 0.9;
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2em;
+            }
+
+            .facts-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🧠 Psychology Fun Facts</h1>
+            <p>Fascinating insights into the human mind</p>
+        </header>
+
+        <div class="facts-grid">
+            <div class="fact-card">
+                <div class="fact-number">1</div>
+                <h3><span class="emoji">💭</span>The Power of Placebo</h3>
+                <p>The placebo effect is so powerful that people can experience real physical improvements just by believing they're receiving treatment. Brain imaging shows that placebos activate the same areas as actual medication!</p>
+            </div>
+
+            <div class="fact-card">
+                <div class="fact-number">2</div>
+                <h3><span class="emoji">😴</span>Memory During Sleep</h3>
+                <p>While you sleep, your brain consolidates memories from short-term to long-term storage. This is why getting enough sleep is crucial for learning and retaining information.</p>
+            </div>
+
+            <div class="fact-card">
+                <div class="fact-number">3</div>
+                <h3><span class="emoji">👁️</span>The Mere Exposure Effect</h3>
+                <p>The more you see something, the more you tend to like it. This is why advertisers repeat their messages so much—familiarity breeds liking!</p>
+            </div>
+
+            <div class="fact-card">
+                <div class="fact-number">4</div>
+                <h3><span class="emoji">🎯</span>The Zeigarnik Effect</h3>
+                <p>We remember unfinished or interrupted tasks better than completed ones. This is why cliffhangers in TV shows are so effective—your brain wants closure!</p>
+            </div>
+
+            <div class="fact-card">
+                <div class="fact-number">5</div>
+                <h3><span class="emoji">🌈</span>Color Affects Mood</h3>
+                <p>Colors have a profound impact on our emotions and psychology. Blue promotes calmness, red increases energy, and yellow stimulates optimism and creativity.</p>
+            </div>
+
+            <div class="fact-card">
+                <div class="fact-number">6</div>
+                <h3><span class="emoji">🧩</span>The Dunning-Kruger Effect</h3>
+                <p>People with minimal knowledge or skill often overestimate their ability, while experts tend to underestimate their competence. It's about recognizing what we don't know!</p>
+            </div>
+        </div>
+
+        <footer>
+            <p>&copy; 2026 Psychology Fun Facts | Exploring the wonders of the human mind</p>
+        </footer>
+    </div>
+</body>
+</html>
